@@ -17,6 +17,10 @@ config/icon="res://metadata/favicon.png"
 config/macos_native_icon="res://metadata/favicon.icns"
 config/windows_native_icon="res://metadata/favicon.ico"
 
+[audio]
+
+general/default_playback_type.web=0
+
 [autoload]
 
 GInput="*res://globals/global_input.gd"
